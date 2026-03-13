@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="teja.example.mod3handson1.HomeFragment"
+        android:label="Home">
+
+        <action
+            android:id="@+id/action_home_to_profile"
+            app:destination="@id/profileFragment"/>
+
+        <action
+            android:id="@+id/action_home_to_settings"
+            app:destination="@id/settingsFragment"/>
+
+        <action
+            android:id="@+id/action_home_to_about"
+            app:destination="@id/aboutFragment"/>
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="teja.example.mod3handson1.ProfileFragment"
+        android:label="Profile"/>
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="teja.example.mod3handson1.SettingsFragment"
+        android:label="Settings"/>
+
+    <fragment
+        android:id="@+id/aboutFragment"
+        android:name="teja.example.mod3handson1.AboutFragment"
+        android:label="About"/>
+
+</navigation>
